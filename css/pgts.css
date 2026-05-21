@@ -1,0 +1,541 @@
+/* Generated from tokens/pgts.tokens.json. Do not edit manually. */
+
+:root {
+  --pgts-base-px: 16;
+  --pgts-heading-font-family: var(--pgts-heading-font-family, Georgia, "Times New Roman", serif);
+  --pgts-body-font-family: var(--pgts-body-font-family, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif);
+  --pgts-heading-wght-axis: 300;
+  --pgts-heading-wdth-axis: 88;
+  --pgts-heading-opsz-axis: 64;
+
+  --pgts-editorial-mega-display-font-size-min: 5rem;
+  --pgts-editorial-mega-display-font-size-max: 7rem;
+  --pgts-editorial-mega-display-font-size-fluid: 5.8333vw;
+  --pgts-editorial-mega-display-font-size-fluid-max: 17.5rem;
+  --pgts-editorial-mega-display-font-size-print: 57pt;
+  --pgts-editorial-mega-display-font-size-print-px: 76px;
+  --pgts-editorial-mega-display-line-height-min: 96px;
+  --pgts-editorial-mega-display-line-height-max: 128px;
+  --pgts-editorial-mega-display-line-height-fluid: 1.1429em;
+  --pgts-editorial-mega-display-letter-spacing: normal;
+
+  --pgts-display-large-font-size-min: 3.667rem;
+  --pgts-display-large-font-size-max: 5rem;
+  --pgts-display-large-font-size-fluid: 4.1667vw;
+  --pgts-display-large-font-size-fluid-max: 12.5rem;
+  --pgts-display-large-font-size-print: 40.5pt;
+  --pgts-display-large-font-size-print-px: 54px;
+  --pgts-display-large-line-height-min: 64px;
+  --pgts-display-large-line-height-max: 96px;
+  --pgts-display-large-line-height-fluid: 1.2em;
+  --pgts-display-large-letter-spacing: normal;
+
+  --pgts-display-font-size-min: 3rem;
+  --pgts-display-font-size-max: 4rem;
+  --pgts-display-font-size-fluid: 3.3333vw;
+  --pgts-display-font-size-fluid-max: 10rem;
+  --pgts-display-font-size-print: 32.25pt;
+  --pgts-display-font-size-print-px: 43px;
+  --pgts-display-line-height-min: 56px;
+  --pgts-display-line-height-max: 72px;
+  --pgts-display-line-height-fluid: 1.125em;
+  --pgts-display-letter-spacing: normal;
+
+  --pgts-headline-large-font-size-min: 2rem;
+  --pgts-headline-large-font-size-max: 2.333rem;
+  --pgts-headline-large-font-size-fluid: 1.9442vw;
+  --pgts-headline-large-font-size-fluid-max: 5.832rem;
+  --pgts-headline-large-font-size-print: 18.75pt;
+  --pgts-headline-large-font-size-print-px: 25px;
+  --pgts-headline-large-line-height-min: 36px;
+  --pgts-headline-large-line-height-max: 44px;
+  --pgts-headline-large-line-height-fluid: 1.1787em;
+  --pgts-headline-large-letter-spacing: normal;
+
+  --pgts-headline-font-size-min: 1.625rem;
+  --pgts-headline-font-size-max: 2rem;
+  --pgts-headline-font-size-fluid: 1.6667vw;
+  --pgts-headline-font-size-fluid-max: 5rem;
+  --pgts-headline-font-size-print: 15.75pt;
+  --pgts-headline-font-size-print-px: 21px;
+  --pgts-headline-line-height-min: 32px;
+  --pgts-headline-line-height-max: 36px;
+  --pgts-headline-line-height-fluid: 1.125em;
+  --pgts-headline-letter-spacing: normal;
+
+  --pgts-title-large-font-size-min: 1.333rem;
+  --pgts-title-large-font-size-max: 1.5rem;
+  --pgts-title-large-font-size-fluid: 1.25vw;
+  --pgts-title-large-font-size-fluid-max: 3.75rem;
+  --pgts-title-large-font-size-print: 12pt;
+  --pgts-title-large-font-size-print-px: 16px;
+  --pgts-title-large-line-height-min: 28px;
+  --pgts-title-large-line-height-max: 28px;
+  --pgts-title-large-line-height-fluid: 1.1667em;
+  --pgts-title-large-letter-spacing: normal;
+
+  --pgts-title-font-size-min: 1.167rem;
+  --pgts-title-font-size-max: 1.333rem;
+  --pgts-title-font-size-fluid: 1.1108vw;
+  --pgts-title-font-size-fluid-max: 3.333rem;
+  --pgts-title-font-size-print: 10.5pt;
+  --pgts-title-font-size-print-px: 14px;
+  --pgts-title-line-height-min: 28px;
+  --pgts-title-line-height-max: 28px;
+  --pgts-title-line-height-fluid: 1.3128em;
+  --pgts-title-letter-spacing: normal;
+
+  --pgts-body-font-size-min: 1rem;
+  --pgts-body-font-size-max: 1rem;
+  --pgts-body-font-size-fluid: 0.8333vw;
+  --pgts-body-font-size-fluid-max: 2.5rem;
+  --pgts-body-font-size-print: 8.16pt;
+  --pgts-body-font-size-print-px: 10.88px;
+  --pgts-body-line-height-min: 20px;
+  --pgts-body-line-height-max: 20px;
+  --pgts-body-line-height-fluid: 1.25em;
+  --pgts-body-letter-spacing: normal;
+
+  --pgts-footnote-font-size-min: 0.833rem;
+  --pgts-footnote-font-size-max: 0.833rem;
+  --pgts-footnote-font-size-fluid: 0.6942vw;
+  --pgts-footnote-font-size-fluid-max: 2.083rem;
+  --pgts-footnote-font-size-print: 6.63pt;
+  --pgts-footnote-font-size-print-px: 8.84px;
+  --pgts-footnote-line-height-min: 20px;
+  --pgts-footnote-line-height-max: 20px;
+  --pgts-footnote-line-height-fluid: 1.5006em;
+  --pgts-footnote-letter-spacing: normal;
+
+  --pgts-caption-font-size-min: 0.667rem;
+  --pgts-caption-font-size-max: 0.667rem;
+  --pgts-caption-font-size-fluid: 0.5558vw;
+  --pgts-caption-font-size-fluid-max: 1.667rem;
+  --pgts-caption-font-size-print: 5.61pt;
+  --pgts-caption-font-size-print-px: 7.48px;
+  --pgts-caption-line-height-min: 16px;
+  --pgts-caption-line-height-max: 16px;
+  --pgts-caption-line-height-fluid: 1.4993em;
+  --pgts-caption-letter-spacing: normal;
+
+  --pgts-legal-font-size-min: 0.417rem;
+  --pgts-legal-font-size-max: 0.417rem;
+  --pgts-legal-font-size-fluid: 0.3475vw;
+  --pgts-legal-font-size-fluid-max: 1.042rem;
+  --pgts-legal-font-size-print: 3.57pt;
+  --pgts-legal-font-size-print-px: 4.76px;
+  --pgts-legal-line-height-min: 12px;
+  --pgts-legal-line-height-max: 12px;
+  --pgts-legal-line-height-fluid: 1.7986em;
+  --pgts-legal-letter-spacing: normal;
+}
+
+.pgts {
+  font-family: var(--pgts-body-font-family);
+}
+
+
+.editorial-mega-display,
+.pgts .editorial-mega-display {
+  font-family: var(--pgts-heading-font-family);
+  font-variation-settings: "wght" var(--pgts-heading-wght-axis), "wdth" var(--pgts-heading-wdth-axis), "opsz" var(--pgts-heading-opsz-axis);
+  font-size: var(--pgts-editorial-mega-display-font-size-min);
+  letter-spacing: var(--pgts-editorial-mega-display-letter-spacing);
+  line-height: var(--pgts-editorial-mega-display-line-height-min);
+}
+
+.display-large,
+.pgts .display-large {
+  font-family: var(--pgts-heading-font-family);
+  font-variation-settings: "wght" var(--pgts-heading-wght-axis), "wdth" var(--pgts-heading-wdth-axis), "opsz" var(--pgts-heading-opsz-axis);
+  font-size: var(--pgts-display-large-font-size-min);
+  letter-spacing: var(--pgts-display-large-letter-spacing);
+  line-height: var(--pgts-display-large-line-height-min);
+}
+
+.display,
+.pgts .display,
+.pgts h1 {
+  font-family: var(--pgts-heading-font-family);
+  font-variation-settings: "wght" var(--pgts-heading-wght-axis), "wdth" var(--pgts-heading-wdth-axis), "opsz" var(--pgts-heading-opsz-axis);
+  font-size: var(--pgts-display-font-size-min);
+  letter-spacing: var(--pgts-display-letter-spacing);
+  line-height: var(--pgts-display-line-height-min);
+}
+
+.headline-large,
+.pgts .headline-large,
+.pgts h2 {
+  font-family: var(--pgts-heading-font-family);
+  font-variation-settings: "wght" var(--pgts-heading-wght-axis), "wdth" var(--pgts-heading-wdth-axis), "opsz" var(--pgts-heading-opsz-axis);
+  font-size: var(--pgts-headline-large-font-size-min);
+  letter-spacing: var(--pgts-headline-large-letter-spacing);
+  line-height: var(--pgts-headline-large-line-height-min);
+}
+
+.headline,
+.pgts .headline {
+  font-family: var(--pgts-heading-font-family);
+  font-variation-settings: "wght" var(--pgts-heading-wght-axis), "wdth" var(--pgts-heading-wdth-axis), "opsz" var(--pgts-heading-opsz-axis);
+  font-size: var(--pgts-headline-font-size-min);
+  letter-spacing: var(--pgts-headline-letter-spacing);
+  line-height: var(--pgts-headline-line-height-min);
+}
+
+.title-large,
+.pgts .title-large,
+.pgts h3 {
+  font-family: var(--pgts-heading-font-family);
+  font-variation-settings: "wght" var(--pgts-heading-wght-axis), "wdth" var(--pgts-heading-wdth-axis), "opsz" var(--pgts-heading-opsz-axis);
+  font-size: var(--pgts-title-large-font-size-min);
+  letter-spacing: var(--pgts-title-large-letter-spacing);
+  line-height: var(--pgts-title-large-line-height-min);
+}
+
+.title,
+.pgts .title,
+.pgts h4 {
+  font-family: var(--pgts-heading-font-family);
+  font-variation-settings: "wght" var(--pgts-heading-wght-axis), "wdth" var(--pgts-heading-wdth-axis), "opsz" var(--pgts-heading-opsz-axis);
+  font-size: var(--pgts-title-font-size-min);
+  letter-spacing: var(--pgts-title-letter-spacing);
+  line-height: var(--pgts-title-line-height-min);
+}
+
+.body,
+.pgts .body,
+.pgts p,
+.pgts h5 {
+  font-family: var(--pgts-body-font-family);
+  font-size: var(--pgts-body-font-size-min);
+  letter-spacing: var(--pgts-body-letter-spacing);
+  line-height: var(--pgts-body-line-height-min);
+}
+
+.footnote,
+.pgts .footnote,
+.pgts h6 {
+  font-family: var(--pgts-body-font-family);
+  font-size: var(--pgts-footnote-font-size-min);
+  letter-spacing: var(--pgts-footnote-letter-spacing);
+  line-height: var(--pgts-footnote-line-height-min);
+}
+
+.caption,
+.pgts .caption {
+  font-family: var(--pgts-body-font-family);
+  font-size: var(--pgts-caption-font-size-min);
+  letter-spacing: var(--pgts-caption-letter-spacing);
+  line-height: var(--pgts-caption-line-height-min);
+}
+
+.legal,
+.pgts .legal {
+  font-family: var(--pgts-body-font-family);
+  font-size: var(--pgts-legal-font-size-min);
+  letter-spacing: var(--pgts-legal-letter-spacing);
+  line-height: var(--pgts-legal-line-height-min);
+}
+
+@media screen and (min-width: 48rem) {
+
+  .editorial-mega-display,
+  .pgts .editorial-mega-display {
+    font-size: var(--pgts-editorial-mega-display-font-size-max);
+    line-height: var(--pgts-editorial-mega-display-line-height-max);
+  }
+  
+  .display-large,
+  .pgts .display-large {
+    font-size: var(--pgts-display-large-font-size-max);
+    line-height: var(--pgts-display-large-line-height-max);
+  }
+  
+  .display,
+  .pgts .display,
+  .pgts h1 {
+    font-size: var(--pgts-display-font-size-max);
+    line-height: var(--pgts-display-line-height-max);
+  }
+  
+  .headline-large,
+  .pgts .headline-large,
+  .pgts h2 {
+    font-size: var(--pgts-headline-large-font-size-max);
+    line-height: var(--pgts-headline-large-line-height-max);
+  }
+  
+  .headline,
+  .pgts .headline {
+    font-size: var(--pgts-headline-font-size-max);
+    line-height: var(--pgts-headline-line-height-max);
+  }
+  
+  .title-large,
+  .pgts .title-large,
+  .pgts h3 {
+    font-size: var(--pgts-title-large-font-size-max);
+    line-height: var(--pgts-title-large-line-height-max);
+  }
+  
+  .title,
+  .pgts .title,
+  .pgts h4 {
+    font-size: var(--pgts-title-font-size-max);
+    line-height: var(--pgts-title-line-height-max);
+  }
+  
+  .body,
+  .pgts .body,
+  .pgts p,
+  .pgts h5 {
+    font-size: var(--pgts-body-font-size-max);
+    line-height: var(--pgts-body-line-height-max);
+  }
+  
+  .footnote,
+  .pgts .footnote,
+  .pgts h6 {
+    font-size: var(--pgts-footnote-font-size-max);
+    line-height: var(--pgts-footnote-line-height-max);
+  }
+  
+  .caption,
+  .pgts .caption {
+    font-size: var(--pgts-caption-font-size-max);
+    line-height: var(--pgts-caption-line-height-max);
+  }
+  
+  .legal,
+  .pgts .legal {
+    font-size: var(--pgts-legal-font-size-max);
+    line-height: var(--pgts-legal-line-height-max);
+  }
+}
+
+
+.fluid .editorial-mega-display,
+.pgts.fluid .editorial-mega-display {
+  font-size: max(var(--pgts-editorial-mega-display-font-size-min), var(--pgts-editorial-mega-display-font-size-fluid));
+  line-height: var(--pgts-editorial-mega-display-line-height-fluid);
+}
+
+.fluid .display-large,
+.pgts.fluid .display-large {
+  font-size: max(var(--pgts-display-large-font-size-min), var(--pgts-display-large-font-size-fluid));
+  line-height: var(--pgts-display-large-line-height-fluid);
+}
+
+.fluid .display,
+.pgts.fluid .display,
+.pgts.fluid h1,
+.pgts .fluid h1 {
+  font-size: max(var(--pgts-display-font-size-min), var(--pgts-display-font-size-fluid));
+  line-height: var(--pgts-display-line-height-fluid);
+}
+
+.fluid .headline-large,
+.pgts.fluid .headline-large,
+.pgts.fluid h2,
+.pgts .fluid h2 {
+  font-size: max(var(--pgts-headline-large-font-size-min), var(--pgts-headline-large-font-size-fluid));
+  line-height: var(--pgts-headline-large-line-height-fluid);
+}
+
+.fluid .headline,
+.pgts.fluid .headline {
+  font-size: max(var(--pgts-headline-font-size-min), var(--pgts-headline-font-size-fluid));
+  line-height: var(--pgts-headline-line-height-fluid);
+}
+
+.fluid .title-large,
+.pgts.fluid .title-large,
+.pgts.fluid h3,
+.pgts .fluid h3 {
+  font-size: max(var(--pgts-title-large-font-size-min), var(--pgts-title-large-font-size-fluid));
+  line-height: var(--pgts-title-large-line-height-fluid);
+}
+
+.fluid .title,
+.pgts.fluid .title,
+.pgts.fluid h4,
+.pgts .fluid h4 {
+  font-size: max(var(--pgts-title-font-size-min), var(--pgts-title-font-size-fluid));
+  line-height: var(--pgts-title-line-height-fluid);
+}
+
+.fluid .body,
+.pgts.fluid .body,
+.pgts.fluid p,
+.pgts .fluid p,
+.pgts.fluid h5,
+.pgts .fluid h5 {
+  font-size: max(var(--pgts-body-font-size-min), var(--pgts-body-font-size-fluid));
+  line-height: var(--pgts-body-line-height-fluid);
+}
+
+.fluid .footnote,
+.pgts.fluid .footnote,
+.pgts.fluid h6,
+.pgts .fluid h6 {
+  font-size: max(var(--pgts-footnote-font-size-min), var(--pgts-footnote-font-size-fluid));
+  line-height: var(--pgts-footnote-line-height-fluid);
+}
+
+.fluid .caption,
+.pgts.fluid .caption {
+  font-size: max(var(--pgts-caption-font-size-min), var(--pgts-caption-font-size-fluid));
+  line-height: var(--pgts-caption-line-height-fluid);
+}
+
+.fluid .legal,
+.pgts.fluid .legal {
+  font-size: max(var(--pgts-legal-font-size-min), var(--pgts-legal-font-size-fluid));
+  line-height: var(--pgts-legal-line-height-fluid);
+}
+
+
+.fluid-clamped .editorial-mega-display,
+.pgts.fluid-clamped .editorial-mega-display {
+  font-size: clamp(var(--pgts-editorial-mega-display-font-size-min), var(--pgts-editorial-mega-display-font-size-fluid), var(--pgts-editorial-mega-display-font-size-fluid-max));
+  line-height: var(--pgts-editorial-mega-display-line-height-fluid);
+}
+
+.fluid-clamped .display-large,
+.pgts.fluid-clamped .display-large {
+  font-size: clamp(var(--pgts-display-large-font-size-min), var(--pgts-display-large-font-size-fluid), var(--pgts-display-large-font-size-fluid-max));
+  line-height: var(--pgts-display-large-line-height-fluid);
+}
+
+.fluid-clamped .display,
+.pgts.fluid-clamped .display,
+.pgts.fluid-clamped h1,
+.pgts .fluid-clamped h1 {
+  font-size: clamp(var(--pgts-display-font-size-min), var(--pgts-display-font-size-fluid), var(--pgts-display-font-size-fluid-max));
+  line-height: var(--pgts-display-line-height-fluid);
+}
+
+.fluid-clamped .headline-large,
+.pgts.fluid-clamped .headline-large,
+.pgts.fluid-clamped h2,
+.pgts .fluid-clamped h2 {
+  font-size: clamp(var(--pgts-headline-large-font-size-min), var(--pgts-headline-large-font-size-fluid), var(--pgts-headline-large-font-size-fluid-max));
+  line-height: var(--pgts-headline-large-line-height-fluid);
+}
+
+.fluid-clamped .headline,
+.pgts.fluid-clamped .headline {
+  font-size: clamp(var(--pgts-headline-font-size-min), var(--pgts-headline-font-size-fluid), var(--pgts-headline-font-size-fluid-max));
+  line-height: var(--pgts-headline-line-height-fluid);
+}
+
+.fluid-clamped .title-large,
+.pgts.fluid-clamped .title-large,
+.pgts.fluid-clamped h3,
+.pgts .fluid-clamped h3 {
+  font-size: clamp(var(--pgts-title-large-font-size-min), var(--pgts-title-large-font-size-fluid), var(--pgts-title-large-font-size-fluid-max));
+  line-height: var(--pgts-title-large-line-height-fluid);
+}
+
+.fluid-clamped .title,
+.pgts.fluid-clamped .title,
+.pgts.fluid-clamped h4,
+.pgts .fluid-clamped h4 {
+  font-size: clamp(var(--pgts-title-font-size-min), var(--pgts-title-font-size-fluid), var(--pgts-title-font-size-fluid-max));
+  line-height: var(--pgts-title-line-height-fluid);
+}
+
+.fluid-clamped .body,
+.pgts.fluid-clamped .body,
+.pgts.fluid-clamped p,
+.pgts .fluid-clamped p,
+.pgts.fluid-clamped h5,
+.pgts .fluid-clamped h5 {
+  font-size: clamp(var(--pgts-body-font-size-min), var(--pgts-body-font-size-fluid), var(--pgts-body-font-size-fluid-max));
+  line-height: var(--pgts-body-line-height-fluid);
+}
+
+.fluid-clamped .footnote,
+.pgts.fluid-clamped .footnote,
+.pgts.fluid-clamped h6,
+.pgts .fluid-clamped h6 {
+  font-size: clamp(var(--pgts-footnote-font-size-min), var(--pgts-footnote-font-size-fluid), var(--pgts-footnote-font-size-fluid-max));
+  line-height: var(--pgts-footnote-line-height-fluid);
+}
+
+.fluid-clamped .caption,
+.pgts.fluid-clamped .caption {
+  font-size: clamp(var(--pgts-caption-font-size-min), var(--pgts-caption-font-size-fluid), var(--pgts-caption-font-size-fluid-max));
+  line-height: var(--pgts-caption-line-height-fluid);
+}
+
+.fluid-clamped .legal,
+.pgts.fluid-clamped .legal {
+  font-size: clamp(var(--pgts-legal-font-size-min), var(--pgts-legal-font-size-fluid), var(--pgts-legal-font-size-fluid-max));
+  line-height: var(--pgts-legal-line-height-fluid);
+}
+
+@media print {
+
+  .editorial-mega-display,
+  .pgts .editorial-mega-display {
+    font-size: var(--pgts-editorial-mega-display-font-size-print);
+  }
+  
+  .display-large,
+  .pgts .display-large {
+    font-size: var(--pgts-display-large-font-size-print);
+  }
+  
+  .display,
+  .pgts .display,
+  .pgts h1 {
+    font-size: var(--pgts-display-font-size-print);
+  }
+  
+  .headline-large,
+  .pgts .headline-large,
+  .pgts h2 {
+    font-size: var(--pgts-headline-large-font-size-print);
+  }
+  
+  .headline,
+  .pgts .headline {
+    font-size: var(--pgts-headline-font-size-print);
+  }
+  
+  .title-large,
+  .pgts .title-large,
+  .pgts h3 {
+    font-size: var(--pgts-title-large-font-size-print);
+  }
+  
+  .title,
+  .pgts .title,
+  .pgts h4 {
+    font-size: var(--pgts-title-font-size-print);
+  }
+  
+  .body,
+  .pgts .body,
+  .pgts p,
+  .pgts h5 {
+    font-size: var(--pgts-body-font-size-print);
+  }
+  
+  .footnote,
+  .pgts .footnote,
+  .pgts h6 {
+    font-size: var(--pgts-footnote-font-size-print);
+  }
+  
+  .caption,
+  .pgts .caption {
+    font-size: var(--pgts-caption-font-size-print);
+  }
+  
+  .legal,
+  .pgts .legal {
+    font-size: var(--pgts-legal-font-size-print);
+  }
+}

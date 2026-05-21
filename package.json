@@ -1,0 +1,54 @@
+{
+  "name": "pretty-good-type-scale",
+  "version": "0.1.0-alpha.0",
+  "type": "module",
+  "description": "Pretty Good Type Scale: a lean alpha type scale for classic and AI-ready design systems.",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "Thierry Charbonnel",
+  "homepage": "https://anotherplanet.io/",
+  "keywords": [
+    "typography",
+    "type-scale",
+    "design-system",
+    "design-tokens",
+    "figma-make",
+    "design-md",
+    "swiftui",
+    "android-compose"
+  ],
+  "sideEffects": [
+    "css/pgts.css"
+  ],
+  "scripts": {
+    "build": "node src/build-css.mjs",
+    "validate": "node src/validate.mjs",
+    "test": "npm run validate"
+  },
+  "files": [
+    "css",
+    "examples",
+    "guidelines",
+    "platforms",
+    "skills",
+    "src",
+    "tokens",
+    "README.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "DESIGN.md",
+    "LICENSE",
+    "SECURITY.md",
+    "SKILL.md"
+  ],
+  "exports": {
+    "./css": "./css/pgts.css",
+    "./tokens": "./tokens/pgts.tokens.json",
+    "./dtcg": "./tokens/pgts.dtcg.json",
+    "./apple": "./platforms/apple/PGTS.swift",
+    "./android": "./platforms/android/PGTSTypography.kt",
+    "./figma-guidelines": "./guidelines/Guidelines.md",
+    "./skill-web": "./skills/web/SKILL.md",
+    "./skill-apple": "./skills/apple/SKILL.md",
+    "./skill-android": "./skills/android/SKILL.md"
+  }
+}
