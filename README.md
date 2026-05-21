@@ -175,11 +175,11 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for development workflow and pull request
 
 PGTS uses a split license:
 
-- Code, scripts, examples, generated CSS, generated Swift, and generated Kotlin: MIT.
-- Canonical token data: CC0 1.0 Universal.
-- Documentation, AI instruction files, Figma Make guidelines, and prose: CC BY 4.0.
+- Code, generated CSS, Swift, Kotlin, scripts, and examples: MIT.
+- Token data and numeric scale values: CC0-1.0.
+- Documentation, README, DESIGN.md, SKILL.md files, and Figma guidelines: CC BY 4.0.
 
-See [LICENSE](LICENSE) for details.
+See [NOTICE.md](NOTICE.md) for the short explanation and [LICENSE](LICENSE) for details.
 
 ## References
 

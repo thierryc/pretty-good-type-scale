@@ -2,13 +2,13 @@
 
 Pretty Good Type Scale uses a split license so implementation code, token data, and documentation can be reused appropriately.
 
-- Code, scripts, examples, generated CSS, generated Swift, and generated Kotlin: MIT License.
-- Canonical token data in `tokens/pgts.tokens.json` and `tokens/pgts.dtcg.json`: CC0 1.0 Universal.
-- Documentation, README, DESIGN.md, SKILL.md files, Figma Make guidelines, and prose explanations: Creative Commons Attribution 4.0 International.
+- Code, generated CSS, Swift, Kotlin, scripts, and examples: MIT.
+- Token data and numeric scale values: CC0-1.0.
+- Documentation, README, DESIGN.md, SKILL.md files, and Figma guidelines: CC BY 4.0.
 
 The project name "Pretty Good Type Scale" and "PGTS" identify this project. This license does not grant trademark rights.
 
-## MIT License
+## MIT
 
 Copyright (c) 2026 Thierry Charbonnel
 
@@ -30,14 +30,14 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## CC0 1.0 Universal
+## CC0-1.0
 
-The token data is dedicated to the public domain under CC0 1.0 Universal where legally possible.
+The token data and numeric scale values are dedicated to the public domain under CC0 1.0 Universal where legally possible.
 
 Legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
 
-## Creative Commons Attribution 4.0 International
+## CC BY 4.0
 
-The documentation and prose guidance are licensed under CC BY 4.0.
+The documentation, README, DESIGN.md, SKILL.md files, Figma guidelines, and prose guidance are licensed under CC BY 4.0.
 
 Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
