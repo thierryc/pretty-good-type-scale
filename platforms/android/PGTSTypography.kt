@@ -63,7 +63,7 @@ data class PGTSTextStyle(
 
 object PGTS {
     const val status: String = "alpha"
-    const val version: String = "0.1.0-alpha.0"
+    const val version: String = "0.1.0-alpha.1"
     const val baseSp: Float = 16f
 
     val leanRoles: List<PGTSRole> = listOf(PGTSRole.DISPLAY, PGTSRole.HEADLINE_LARGE, PGTSRole.TITLE_LARGE, PGTSRole.TITLE, PGTSRole.BODY, PGTSRole.FOOTNOTE)

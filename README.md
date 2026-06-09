@@ -20,8 +20,10 @@ Start here if you are using PGTS with an AI tool.
 | `guidelines/Guidelines.md` | Concise design-system rules for Figma Make | Figma Make |
 | `guidelines/tokens.md` | PGTS role tables and exact values for Figma Make guidance | Figma Make |
 | `tokens/pgts.tokens.json` | Canonical source of truth for every role, value, alias, and platform export | Any token pipeline |
+| `tokens/apple-dynamic-type.json` | Apple Dynamic Type names, role mappings, scale tables, and source status | Apple token pipeline |
 | `tokens/pgts.dtcg.json` | DTCG-style export for tools that expect `$type` and `$value` records | Token tooling |
 | `css/pgts.css` | Generated CSS for default, `.fluid`, and `.fluid-clamped` web modes | Web projects |
+| `examples/apple-dynamic-type.html` | Static Apple Dynamic Type visualization tool | Designers and engineers |
 
 Each AI-facing file is purpose-specific. Do not chain `SKILL.md`, `DESIGN.md`, and `Guidelines.md` together as if they were one instruction set; choose the file that matches the tool.
 
@@ -153,6 +155,10 @@ Native starter files are generated from the same JSON:
 
 These files do not bundle fonts. They expose PGTS roles and values so teams can map them to their own typefaces and platform text-scaling behavior.
 
+The Apple export also reads `tokens/apple-dynamic-type.json`. PGTS `.large` remains the desired baseline, while Apple Dynamic Type sizes scale from the mapped Apple text style. Use SwiftUI `Font.custom(_:size:relativeTo:)` or UIKit `UIFontMetrics(forTextStyle:).scaledFont(for:)` for production text scaling.
+
+To inspect the generated Apple scale in a browser, open `examples/apple-dynamic-type.html`.
+
 ## Why The Name
 
 Pretty Good Type Scale is named in the spirit of Pretty Good Privacy: modest, practical, and useful enough to put serious ideas into everyday hands. PGTS is not a promise of perfect typography. It is a good starting point that should be tuned to the selected typeface and medium.
@@ -194,5 +200,10 @@ See [NOTICE.md](NOTICE.md) for the short explanation and [LICENSE](LICENSE) for 
 - MDN: print CSS - https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Printing
 - W3C Design Tokens Format - https://www.w3.org/community/reports/design-tokens/CG-FINAL-format-20251028/
 - WCAG Resize Text - https://w3c.github.io/wcag/understanding/resize-text.html
+- Apple UIKit Dynamic Type - https://developer.apple.com/documentation/UIKit/scaling-fonts-automatically
+- Apple SwiftUI custom fonts - https://developer.apple.com/documentation/SwiftUI/Applying-Custom-Fonts-to-Text
+- Apple DynamicTypeSize - https://developer.apple.com/documentation/swiftui/dynamictypesize
+- Apple HIG Typography - https://developer.apple.com/design/human-interface-guidelines/typography
+- Apple WWDC 2026 session 221 - https://developer.apple.com/videos/play/wwdc2026/221/
 - PrintWiki Point Size - https://printwiki.org/Point_Size
 - MacKellar, The American Printer - https://www.gutenberg.org/files/56817/56817-h/56817-h.htm

@@ -11,6 +11,14 @@ Canonical roles: `editorial-mega-display`, `display-large`, `display`, `headline
 
 Lean roles for product implementation: `display`, `headline-large`, `title-large`, `title`, `body`, `footnote`.
 
+
+## Semantic Typography Rules
+
+- Prefer PGTS semantic HTML aliases when the generated CSS maps them already. For example, use native `h2` for the `headline-large` role instead of adding `class="display"`, and use native `h3` for the `title-large` role instead of restating it with a class.
+- Treat PGTS margins, line height, pseudo-element spacing, optical-size settings, and role sizing as part of the typography system. Do not reset or override them while making ordinary layout changes.
+- Solve layout problems with containers first: grid structure, column widths, gaps, padding, alignment, and wrapping. Do not add arbitrary `max-width` limits, font-size changes, line-height changes, or margin resets to PGTS text roles unless the user or design explicitly asks for that special treatment.
+- If a special component needs a local exception, scope it narrowly to that component and the exact selector, preserve the semantic element or role, and override only the required property. Example: a specific grid card may set its own `h2` `margin-top` and `margin-bottom` to `0` when explicitly requested, while leaving PGTS sizing intact.
+
 ## Coding Workflow
 
 1. Inspect [tokens/pgts.tokens.json](tokens/pgts.tokens.json) before changing typography.
@@ -60,6 +68,8 @@ Apply the host app's font family separately. Do not convert Android `sp` values 
 
 - Do not invent extra steps between roles unless the user explicitly requests a fork.
 - Do not replace semantic roles with framework-only names.
+- Do not add explicit PGTS role classes to native semantic headings when the HTML alias already provides the intended role.
+- Do not override PGTS spacing or sizing as a layout shortcut; use scoped exceptions only when the user or design explicitly calls for them.
 - Do not copy CSS values into native exports by hand.
 - Do not remove print values, traditional names, or platform exports during web-only changes.
 - Do not treat PGTS as final art direction; tune it against the selected typeface and real copy.

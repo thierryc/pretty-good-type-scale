@@ -41,6 +41,17 @@ Use explicit classes when the HTML tag and type role differ:
 <p class="headline-large">Section-like copy set as a paragraph</p>
 ```
 
+
+## Semantic HTML and Scoped Overrides
+
+PGTS maps semantic HTML to roles where appropriate. In PGTS-wrapped content, prefer the native element when it already carries the intended role: `h1` for display, `h2` for headline-large, `h3` for title-large, `h4` for title, and `p` for body copy.
+
+Use explicit PGTS classes only when the HTML element and visual role intentionally differ. Do not add `display` to an `h2`, `title-large` to an `h3`, or similar class restatements when the alias is already correct.
+
+Do not override PGTS typography metrics during ordinary layout work. Avoid local resets for heading margins, paragraph margins, line height, font size, letter spacing, pseudo-element spacing, or arbitrary text `max-width` caps. Adjust grid/flex layout, container width, section gaps, padding, and alignment first.
+
+Scoped exceptions are allowed only for a specific component behavior or when explicitly requested by the design/user. Keep them narrow, such as `.featureGrid h2 { margin-top: 0; margin-bottom: 0; }`, and leave the semantic element and PGTS role sizing intact.
+
 ## Modes
 
 - Use default mode for conservative product UI.
@@ -68,6 +79,7 @@ Do not edit [css/pgts.css](../../css/pgts.css) by hand. Update [tokens/pgts.toke
 
 - Check one narrow viewport and one desktop viewport.
 - Confirm no horizontal overflow from display roles.
+- Inspect important headings and copy to confirm they keep semantic PGTS roles without unnecessary class restatements or layout-driven metric overrides.
 - Check browser zoom up to 200 percent.
 - Confirm the chosen font still reads correctly at `body`, `footnote`, `caption`, and `legal`.
 - Run `npm run validate` after token or generator changes.

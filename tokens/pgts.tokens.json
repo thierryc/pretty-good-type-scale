@@ -1,7 +1,7 @@
 {
   "name": "Pretty Good Type Scale",
   "shortName": "PGTS",
-  "version": "0.1.0-alpha.0",
+  "version": "0.1.0-alpha.1",
   "status": "alpha",
   "basePx": 16,
   "description": "A relatively lean type scale, cherry-picked from print and electronic conventions, for classic and AI-ready design systems.",

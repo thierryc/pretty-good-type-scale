@@ -1,0 +1,410 @@
+{
+  "version": "2026-06-09",
+  "description": "Apple Dynamic Type adapter data for Pretty Good Type Scale. PGTS .large values remain the desired baseline; Apple tables provide scaling curves and platform naming.",
+  "sources": [
+    {
+      "label": "UIKit scaling fonts automatically",
+      "url": "https://developer.apple.com/documentation/UIKit/scaling-fonts-automatically"
+    },
+    {
+      "label": "SwiftUI applying custom fonts to text",
+      "url": "https://developer.apple.com/documentation/SwiftUI/Applying-Custom-Fonts-to-Text"
+    },
+    {
+      "label": "SwiftUI DynamicTypeSize",
+      "url": "https://developer.apple.com/documentation/swiftui/dynamictypesize"
+    },
+    {
+      "label": "Apple HIG Typography",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/typography"
+    },
+    {
+      "label": "WWDC 2026 session 221",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/221/"
+    }
+  ],
+  "dynamicTypeSizes": [
+    {
+      "id": "xSmall",
+      "label": "xSmall",
+      "appleLabel": "xSmall",
+      "swiftUICase": "xSmall",
+      "uiContentSizeCategory": "extraSmall",
+      "isAccessibilitySize": false
+    },
+    {
+      "id": "small",
+      "label": "Small",
+      "appleLabel": "Small",
+      "swiftUICase": "small",
+      "uiContentSizeCategory": "small",
+      "isAccessibilitySize": false
+    },
+    {
+      "id": "medium",
+      "label": "Medium",
+      "appleLabel": "Medium",
+      "swiftUICase": "medium",
+      "uiContentSizeCategory": "medium",
+      "isAccessibilitySize": false
+    },
+    {
+      "id": "large",
+      "label": "Large",
+      "appleLabel": "Large (default)",
+      "swiftUICase": "large",
+      "uiContentSizeCategory": "large",
+      "isAccessibilitySize": false
+    },
+    {
+      "id": "xLarge",
+      "label": "xLarge",
+      "appleLabel": "xLarge",
+      "swiftUICase": "xLarge",
+      "uiContentSizeCategory": "extraLarge",
+      "isAccessibilitySize": false
+    },
+    {
+      "id": "xxLarge",
+      "label": "xxLarge",
+      "appleLabel": "xxLarge",
+      "swiftUICase": "xxLarge",
+      "uiContentSizeCategory": "extraExtraLarge",
+      "isAccessibilitySize": false
+    },
+    {
+      "id": "xxxLarge",
+      "label": "xxxLarge",
+      "appleLabel": "xxxLarge",
+      "swiftUICase": "xxxLarge",
+      "uiContentSizeCategory": "extraExtraExtraLarge",
+      "isAccessibilitySize": false
+    },
+    {
+      "id": "accessibility1",
+      "label": "Accessibility 1",
+      "appleLabel": "AX1",
+      "swiftUICase": "accessibility1",
+      "uiContentSizeCategory": "accessibilityMedium",
+      "isAccessibilitySize": true
+    },
+    {
+      "id": "accessibility2",
+      "label": "Accessibility 2",
+      "appleLabel": "AX2",
+      "swiftUICase": "accessibility2",
+      "uiContentSizeCategory": "accessibilityLarge",
+      "isAccessibilitySize": true
+    },
+    {
+      "id": "accessibility3",
+      "label": "Accessibility 3",
+      "appleLabel": "AX3",
+      "swiftUICase": "accessibility3",
+      "uiContentSizeCategory": "accessibilityExtraLarge",
+      "isAccessibilitySize": true
+    },
+    {
+      "id": "accessibility4",
+      "label": "Accessibility 4",
+      "appleLabel": "AX4",
+      "swiftUICase": "accessibility4",
+      "uiContentSizeCategory": "accessibilityExtraExtraLarge",
+      "isAccessibilitySize": true
+    },
+    {
+      "id": "accessibility5",
+      "label": "Accessibility 5",
+      "appleLabel": "AX5",
+      "swiftUICase": "accessibility5",
+      "uiContentSizeCategory": "accessibilityExtraExtraExtraLarge",
+      "isAccessibilitySize": true
+    }
+  ],
+  "textStyles": [
+    {
+      "id": "largeTitle",
+      "appleLabel": "Large Title",
+      "swiftUITextStyle": "largeTitle",
+      "uiKitTextStyle": "largeTitle"
+    },
+    {
+      "id": "title",
+      "appleLabel": "Title 1",
+      "swiftUITextStyle": "title",
+      "uiKitTextStyle": "title1"
+    },
+    {
+      "id": "title2",
+      "appleLabel": "Title 2",
+      "swiftUITextStyle": "title2",
+      "uiKitTextStyle": "title2"
+    },
+    {
+      "id": "title3",
+      "appleLabel": "Title 3",
+      "swiftUITextStyle": "title3",
+      "uiKitTextStyle": "title3"
+    },
+    {
+      "id": "headline",
+      "appleLabel": "Headline",
+      "swiftUITextStyle": "headline",
+      "uiKitTextStyle": "headline"
+    },
+    {
+      "id": "body",
+      "appleLabel": "Body",
+      "swiftUITextStyle": "body",
+      "uiKitTextStyle": "body"
+    },
+    {
+      "id": "footnote",
+      "appleLabel": "Footnote",
+      "swiftUITextStyle": "footnote",
+      "uiKitTextStyle": "footnote"
+    },
+    {
+      "id": "caption1",
+      "appleLabel": "Caption 1",
+      "swiftUITextStyle": "caption",
+      "uiKitTextStyle": "caption1"
+    },
+    {
+      "id": "caption2",
+      "appleLabel": "Caption 2",
+      "swiftUITextStyle": "caption2",
+      "uiKitTextStyle": "caption2"
+    }
+  ],
+  "roleMappings": {
+    "editorial-mega-display": {
+      "dynamicTextStyle": "largeTitle",
+      "tvOSStyle": "title1"
+    },
+    "display-large": {
+      "dynamicTextStyle": "largeTitle",
+      "tvOSStyle": "title1"
+    },
+    "display": {
+      "dynamicTextStyle": "largeTitle",
+      "tvOSStyle": "title1"
+    },
+    "headline-large": {
+      "dynamicTextStyle": "title",
+      "tvOSStyle": "title2"
+    },
+    "headline": {
+      "dynamicTextStyle": "title2",
+      "tvOSStyle": "title3"
+    },
+    "title-large": {
+      "dynamicTextStyle": "title3",
+      "tvOSStyle": "headline"
+    },
+    "title": {
+      "dynamicTextStyle": "headline",
+      "tvOSStyle": "subtitle1"
+    },
+    "body": {
+      "dynamicTextStyle": "body",
+      "tvOSStyle": "body"
+    },
+    "footnote": {
+      "dynamicTextStyle": "footnote",
+      "tvOSStyle": "callout"
+    },
+    "caption": {
+      "dynamicTextStyle": "caption1",
+      "tvOSStyle": "caption1"
+    },
+    "legal": {
+      "dynamicTextStyle": "caption2",
+      "tvOSStyle": "caption2"
+    }
+  },
+  "platforms": {
+    "iOS": {
+      "label": "iOS",
+      "sourceStatus": "exact",
+      "sourceNote": "Uses Apple HIG iOS/iPadOS Dynamic Type size tables.",
+      "baseMode": "mobile",
+      "supportsUserDynamicType": true,
+      "scaleSourcePlatform": "iOS"
+    },
+    "iPadOS": {
+      "label": "iPadOS",
+      "sourceStatus": "exact",
+      "sourceNote": "Uses the same Apple HIG Dynamic Type size tables as iOS.",
+      "baseMode": "desktop",
+      "supportsUserDynamicType": true,
+      "scaleSourcePlatform": "iOS"
+    },
+    "macOS": {
+      "label": "macOS",
+      "sourceStatus": "static",
+      "sourceNote": "SwiftUI dynamicTypeSize cannot be changed by users on macOS and does not affect text size.",
+      "baseMode": "desktop",
+      "supportsUserDynamicType": false,
+      "scaleSourcePlatform": "macOS"
+    },
+    "tvOS": {
+      "label": "tvOS",
+      "sourceStatus": "projected",
+      "sourceNote": "tvOS 27 Large Text follows Dynamic Type, but this table is projected from iOS ratios until exact tvOS 27 SDK probe data is added.",
+      "baseMode": "tvOS",
+      "supportsUserDynamicType": true,
+      "scaleSourcePlatform": "iOS"
+    }
+  },
+  "iosTextStyleMetrics": {
+    "largeTitle": {
+      "xSmall": { "pointSize": 31, "lineHeight": 38 },
+      "small": { "pointSize": 32, "lineHeight": 39 },
+      "medium": { "pointSize": 33, "lineHeight": 40 },
+      "large": { "pointSize": 34, "lineHeight": 41 },
+      "xLarge": { "pointSize": 36, "lineHeight": 43 },
+      "xxLarge": { "pointSize": 38, "lineHeight": 46 },
+      "xxxLarge": { "pointSize": 40, "lineHeight": 48 },
+      "accessibility1": { "pointSize": 44, "lineHeight": 52 },
+      "accessibility2": { "pointSize": 48, "lineHeight": 57 },
+      "accessibility3": { "pointSize": 52, "lineHeight": 61 },
+      "accessibility4": { "pointSize": 56, "lineHeight": 66 },
+      "accessibility5": { "pointSize": 60, "lineHeight": 70 }
+    },
+    "title": {
+      "xSmall": { "pointSize": 25, "lineHeight": 31 },
+      "small": { "pointSize": 26, "lineHeight": 32 },
+      "medium": { "pointSize": 27, "lineHeight": 33 },
+      "large": { "pointSize": 28, "lineHeight": 34 },
+      "xLarge": { "pointSize": 30, "lineHeight": 37 },
+      "xxLarge": { "pointSize": 32, "lineHeight": 39 },
+      "xxxLarge": { "pointSize": 34, "lineHeight": 41 },
+      "accessibility1": { "pointSize": 38, "lineHeight": 46 },
+      "accessibility2": { "pointSize": 43, "lineHeight": 51 },
+      "accessibility3": { "pointSize": 48, "lineHeight": 57 },
+      "accessibility4": { "pointSize": 53, "lineHeight": 62 },
+      "accessibility5": { "pointSize": 58, "lineHeight": 68 }
+    },
+    "title2": {
+      "xSmall": { "pointSize": 19, "lineHeight": 24 },
+      "small": { "pointSize": 20, "lineHeight": 25 },
+      "medium": { "pointSize": 21, "lineHeight": 26 },
+      "large": { "pointSize": 22, "lineHeight": 28 },
+      "xLarge": { "pointSize": 24, "lineHeight": 30 },
+      "xxLarge": { "pointSize": 26, "lineHeight": 32 },
+      "xxxLarge": { "pointSize": 28, "lineHeight": 34 },
+      "accessibility1": { "pointSize": 34, "lineHeight": 41 },
+      "accessibility2": { "pointSize": 39, "lineHeight": 47 },
+      "accessibility3": { "pointSize": 44, "lineHeight": 52 },
+      "accessibility4": { "pointSize": 50, "lineHeight": 59 },
+      "accessibility5": { "pointSize": 56, "lineHeight": 66 }
+    },
+    "title3": {
+      "xSmall": { "pointSize": 17, "lineHeight": 22 },
+      "small": { "pointSize": 18, "lineHeight": 23 },
+      "medium": { "pointSize": 19, "lineHeight": 24 },
+      "large": { "pointSize": 20, "lineHeight": 25 },
+      "xLarge": { "pointSize": 22, "lineHeight": 28 },
+      "xxLarge": { "pointSize": 24, "lineHeight": 30 },
+      "xxxLarge": { "pointSize": 26, "lineHeight": 32 },
+      "accessibility1": { "pointSize": 31, "lineHeight": 38 },
+      "accessibility2": { "pointSize": 37, "lineHeight": 44 },
+      "accessibility3": { "pointSize": 43, "lineHeight": 51 },
+      "accessibility4": { "pointSize": 49, "lineHeight": 58 },
+      "accessibility5": { "pointSize": 55, "lineHeight": 65 }
+    },
+    "headline": {
+      "xSmall": { "pointSize": 14, "lineHeight": 19 },
+      "small": { "pointSize": 15, "lineHeight": 20 },
+      "medium": { "pointSize": 16, "lineHeight": 21 },
+      "large": { "pointSize": 17, "lineHeight": 22 },
+      "xLarge": { "pointSize": 19, "lineHeight": 24 },
+      "xxLarge": { "pointSize": 21, "lineHeight": 26 },
+      "xxxLarge": { "pointSize": 23, "lineHeight": 29 },
+      "accessibility1": { "pointSize": 28, "lineHeight": 34 },
+      "accessibility2": { "pointSize": 33, "lineHeight": 40 },
+      "accessibility3": { "pointSize": 40, "lineHeight": 48 },
+      "accessibility4": { "pointSize": 47, "lineHeight": 56 },
+      "accessibility5": { "pointSize": 53, "lineHeight": 62 }
+    },
+    "body": {
+      "xSmall": { "pointSize": 14, "lineHeight": 19 },
+      "small": { "pointSize": 15, "lineHeight": 20 },
+      "medium": { "pointSize": 16, "lineHeight": 21 },
+      "large": { "pointSize": 17, "lineHeight": 22 },
+      "xLarge": { "pointSize": 19, "lineHeight": 24 },
+      "xxLarge": { "pointSize": 21, "lineHeight": 26 },
+      "xxxLarge": { "pointSize": 23, "lineHeight": 29 },
+      "accessibility1": { "pointSize": 28, "lineHeight": 34 },
+      "accessibility2": { "pointSize": 33, "lineHeight": 40 },
+      "accessibility3": { "pointSize": 40, "lineHeight": 48 },
+      "accessibility4": { "pointSize": 47, "lineHeight": 56 },
+      "accessibility5": { "pointSize": 53, "lineHeight": 62 }
+    },
+    "footnote": {
+      "xSmall": { "pointSize": 12, "lineHeight": 16 },
+      "small": { "pointSize": 12, "lineHeight": 16 },
+      "medium": { "pointSize": 12, "lineHeight": 16 },
+      "large": { "pointSize": 13, "lineHeight": 18 },
+      "xLarge": { "pointSize": 15, "lineHeight": 20 },
+      "xxLarge": { "pointSize": 17, "lineHeight": 22 },
+      "xxxLarge": { "pointSize": 19, "lineHeight": 24 },
+      "accessibility1": { "pointSize": 23, "lineHeight": 29 },
+      "accessibility2": { "pointSize": 27, "lineHeight": 33 },
+      "accessibility3": { "pointSize": 33, "lineHeight": 40 },
+      "accessibility4": { "pointSize": 38, "lineHeight": 46 },
+      "accessibility5": { "pointSize": 44, "lineHeight": 52 }
+    },
+    "caption1": {
+      "xSmall": { "pointSize": 11, "lineHeight": 13 },
+      "small": { "pointSize": 11, "lineHeight": 13 },
+      "medium": { "pointSize": 11, "lineHeight": 13 },
+      "large": { "pointSize": 12, "lineHeight": 16 },
+      "xLarge": { "pointSize": 14, "lineHeight": 19 },
+      "xxLarge": { "pointSize": 16, "lineHeight": 21 },
+      "xxxLarge": { "pointSize": 18, "lineHeight": 23 },
+      "accessibility1": { "pointSize": 22, "lineHeight": 28 },
+      "accessibility2": { "pointSize": 26, "lineHeight": 32 },
+      "accessibility3": { "pointSize": 32, "lineHeight": 39 },
+      "accessibility4": { "pointSize": 37, "lineHeight": 44 },
+      "accessibility5": { "pointSize": 43, "lineHeight": 51 }
+    },
+    "caption2": {
+      "xSmall": { "pointSize": 11, "lineHeight": 13 },
+      "small": { "pointSize": 11, "lineHeight": 13 },
+      "medium": { "pointSize": 11, "lineHeight": 13 },
+      "large": { "pointSize": 11, "lineHeight": 13 },
+      "xLarge": { "pointSize": 13, "lineHeight": 18 },
+      "xxLarge": { "pointSize": 15, "lineHeight": 20 },
+      "xxxLarge": { "pointSize": 17, "lineHeight": 22 },
+      "accessibility1": { "pointSize": 20, "lineHeight": 25 },
+      "accessibility2": { "pointSize": 24, "lineHeight": 30 },
+      "accessibility3": { "pointSize": 29, "lineHeight": 35 },
+      "accessibility4": { "pointSize": 34, "lineHeight": 41 },
+      "accessibility5": { "pointSize": 40, "lineHeight": 48 }
+    }
+  },
+  "macOSTextStyleMetrics": {
+    "largeTitle": { "pointSize": 26, "lineHeight": 32 },
+    "title": { "pointSize": 22, "lineHeight": 26 },
+    "title2": { "pointSize": 17, "lineHeight": 22 },
+    "title3": { "pointSize": 15, "lineHeight": 20 },
+    "headline": { "pointSize": 13, "lineHeight": 16 },
+    "body": { "pointSize": 13, "lineHeight": 16 },
+    "footnote": { "pointSize": 10, "lineHeight": 13 },
+    "caption1": { "pointSize": 10, "lineHeight": 13 },
+    "caption2": { "pointSize": 10, "lineHeight": 13 }
+  },
+  "tvOSLargeTextStyleMetrics": {
+    "title1": { "pointSize": 76, "lineHeight": 96 },
+    "title2": { "pointSize": 57, "lineHeight": 66 },
+    "title3": { "pointSize": 48, "lineHeight": 56 },
+    "headline": { "pointSize": 38, "lineHeight": 46 },
+    "subtitle1": { "pointSize": 38, "lineHeight": 46 },
+    "callout": { "pointSize": 31, "lineHeight": 38 },
+    "body": { "pointSize": 29, "lineHeight": 36 },
+    "caption1": { "pointSize": 25, "lineHeight": 32 },
+    "caption2": { "pointSize": 23, "lineHeight": 30 }
+  }
+}
